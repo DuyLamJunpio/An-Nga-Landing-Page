@@ -59,7 +59,7 @@ Từ nghiên cứu kết quả tìm kiếm thực tế tại thị trường thu
   - `H2`: Câu hỏi thường gặp khi thuê xe tại An Nga
   - `H2`: Gọi ngay để giữ xe trống & hẹn điểm giao tận nơi.
 - **Structured Data (JSON-LD)**: `Organization` + 2× `AutoRental` (hai chi nhánh thực tế với `OfferCatalog` khớp 100% bảng giá hiển thị) + `FAQPage` (6 câu hỏi thật).
-- **Chiến lược Internal Linking & Mở rộng sau này**: Có thể tách thêm trang con `/bang-gia-thue-xe-thang/`, `/thue-xe-may-dien-da-nang/`, `/kinh-nghiem-thue-xe-may-da-nang/` và bản tiếng Anh `/en/` khi mở rộng SEO đa ngôn ngữ (đồng bộ với nhóm khách quốc tế trên biển hiệu cửa hàng).
+- **Chiến lược Internal Linking & Đa ngôn ngữ đã triển khai**: Đã triển khai 3 phiên bản ngôn ngữ tĩnh chuẩn SEO: tiếng Việt (`/`), tiếng Anh (`/en/`) và tiếng Hàn (`/ko/`), đồng bộ thẻ `hreflang`, `og:locale`/`og:locale:alternate`, `sitemap.xml` kèm `xhtml:link`, `availableLanguage: ["Vietnamese", "English", "Korean"]` trong JSON-LD, và nút chuyển ngôn ngữ `VI | EN | KO` không dùng JavaScript trên header & footer. Có thể mở rộng thêm trang con `/bang-gia-thue-xe-thang/` hoặc `/thue-xe-may-dien-da-nang/` sau này.
 
 ---
 

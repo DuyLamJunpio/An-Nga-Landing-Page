@@ -10,7 +10,11 @@ Dự án Landing Page thương mại hoàn chỉnh cho thương hiệu **AN NGA 
 
 ```text
 an-nga-motorbike-rental/
-├── index.html                          # Landing Page chính (Semantic HTML5 + JSON-LD)
+├── index.html                          # Bản tiếng Việt mặc định (lang="vi", hreflang)
+├── en/
+│   └── index.html                      # Bản tiếng Anh (lang="en", hreflang)
+├── ko/
+│   └── index.html                      # Bản tiếng Hàn (lang="ko", hreflang)
 ├── assets/
 │   ├── css/
 │   │   └── style.css                   # Design System (CSS Variables) + Mobile-first Responsive
@@ -35,7 +39,7 @@ an-nga-motorbike-rental/
 │       └── storefront-street-view.webp # Góc nhìn đường phố (IMG_6006)
 ├── favicon.svg                         # Biểu tượng thương hiệu SVG từ logo gốc
 ├── robots.txt                          # Cấu hình thu thập dữ liệu (chưa bật sitemap domain thật)
-├── sitemap.xml                         # Sitemap mẫu (thay thế YOUR-DOMAIN.com khi xuất bản)
+├── sitemap.xml                         # Sitemap mẫu đa ngôn ngữ VI / EN / KO (xhtml:link hreflang)
 ├── README.md                           # Tài liệu triển khai & bàn giao
 └── SEO-REPORT.md                       # Báo cáo nghiên cứu, SEO, IA, Design System & QA
 ```
@@ -71,6 +75,7 @@ Toàn bộ dữ liệu trên Landing Page được trích xuất trực tiếp t
 3. **Accordion Hỏi đáp (FAQ)**: Dùng thẻ nguyên bản `<details>` và `<summary>` hỗ trợ bàn phím và screen reader.
 4. **Thanh CTA cố định trên di động (`< 768px`)**: Nút gọi trực tiếp `tel:+84905585575` và nút cuộn nhanh tới bảng giá.
 5. **Biểu mẫu yêu cầu giữ xe**: HTML5 validation nguyên bản (`required`, `type="tel"`, `type="date"`, `label` rõ ràng). **Chưa kết nối máy chủ gửi dữ liệu** (không giả lập gửi thành công).
+6. **Chuyển đổi đa ngôn ngữ tĩnh chuẩn SEO (`VI | EN | KO`)**: Dùng liên kết `<a hreflang="...">` giữa 3 trang `index.html`, `en/index.html`, `ko/index.html`, không dùng JavaScript chuyển ngữ để công cụ tìm kiếm thu thập đầy đủ cả 3 phiên bản; tiếng Hàn dùng `word-break: keep-all` và hệ font sans-serif gốc hệ điều hành để tránh tải file font nặng.
 
 ---
 

@@ -10,10 +10,17 @@
   <meta name="author" content="AN NGA Motorbike Rental">
   <meta name="format-detection" content="telephone=yes">
 
+  <!-- Đa ngôn ngữ / hreflang (cập nhật sang URL tuyệt đối khi triển khai domain thật) -->
+  <link rel="alternate" hreflang="vi" href="index.html">
+  <link rel="alternate" hreflang="en" href="en/index.html">
+  <link rel="alternate" hreflang="ko" href="ko/index.html">
+  <link rel="alternate" hreflang="x-default" href="index.html">
+
   <!-- Open Graph / Social Sharing (cập nhật URL tuyệt đối khi triển khai tên miền chính thức) -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="vi_VN">
   <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="ko_KR">
   <meta property="og:site_name" content="Thuê Xe Máy An Nga Đà Nẵng">
   <meta property="og:title" content="Thuê Xe Máy Đà Nẵng An Nga | Bảng Giá Rõ Ràng, Giao Tận Nơi">
   <meta property="og:description" content="Xe số 100.000đ/ngày, xe tay ga 120.000đ/ngày, xe ga đời mới 150.000đ/ngày. Hỗ trợ thuê tháng từ 1.300.000đ. Giao xe miễn phí bán kính 2km tại Đà Nẵng.">
@@ -58,14 +65,14 @@
             "telephone": "+84905585575",
             "contactType": "reservations",
             "areaServed": "VN",
-            "availableLanguage": ["Vietnamese", "English"]
+            "availableLanguage": ["Vietnamese", "English", "Korean"]
           },
           {
             "@type": "ContactPoint",
             "telephone": "+84962585575",
             "contactType": "customer service",
             "areaServed": "VN",
-            "availableLanguage": ["Vietnamese", "English"]
+            "availableLanguage": ["Vietnamese", "English", "Korean"]
           }
         ]
       },
@@ -273,11 +280,19 @@
       </a>
 
       <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Mở hoặc đóng menu điều hướng">
-      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
-        <span></span>
-        <span></span>
-        <span></span>
-      </label>
+
+      <div class="site-header__controls">
+        <div class="lang-switch" role="navigation" aria-label="Chọn ngôn ngữ">
+          <a href="index.html" class="lang-switch__link" hreflang="vi" lang="vi" aria-current="page" title="Tiếng Việt">VI</a>
+          <a href="en/index.html" class="lang-switch__link" hreflang="en" lang="en" title="English">EN</a>
+          <a href="ko/index.html" class="lang-switch__link" hreflang="ko" lang="ko" title="한국어">KO</a>
+        </div>
+        <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+      </div>
 
       <nav class="site-nav" aria-label="Điều hướng chính">
         <ul class="site-nav__list">
@@ -1060,7 +1075,12 @@
           <li><a href="tel:+84905585575" class="footer-phone">0905 585 575</a></li>
           <li><a href="tel:+84962585575" class="footer-phone">0962 585 575</a></li>
         </ul>
-        <p class="footer-note">Hỗ trợ tiếng Việt &amp; tiếng Anh (theo ấn phẩm An Nga).</p>
+        <p class="footer-note">Biển hiệu &amp; ấn phẩm hỗ trợ tiếng Việt, tiếng Anh và tiếng Hàn.</p>
+        <nav class="footer-langs" aria-label="Ngôn ngữ">
+          <a href="index.html" hreflang="vi" lang="vi" aria-current="page">Tiếng Việt</a>
+          <a href="en/index.html" hreflang="en" lang="en">English</a>
+          <a href="ko/index.html" hreflang="ko" lang="ko">한국어</a>
+        </nav>
       </div>
     </div>
 
