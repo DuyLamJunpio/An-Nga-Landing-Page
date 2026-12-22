@@ -77,6 +77,7 @@ Toàn bộ dữ liệu trên Landing Page được trích xuất trực tiếp t
 ## 4. Hướng dẫn triển khai thực tế
 
 1. Upload toàn bộ thư mục dự án lên dịch vụ hosting tĩnh (Cloudflare Pages, Netlify, Vercel, GitHub Pages hoặc Nginx/Apache).
+   - Repo này có workflow GitHub Pages tại `.github/workflows/deploy-pages.yml`; sau khi bật Pages với nguồn **GitHub Actions**, mỗi lần push lên `main` sẽ tự triển khai tại `https://duylamjunpio.github.io/An-Nga-Landing-Page/`.
 2. Cấu hình chứng chỉ HTTPS và tên miền chính thức.
 3. Cập nhật đường dẫn tuyệt đối theo tên miền thật tại:
    - Thẻ `<link rel="canonical" href="https://YOUR-DOMAIN.com/">` (thêm vào `<head>` của `index.html`).
