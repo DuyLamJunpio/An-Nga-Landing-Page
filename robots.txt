@@ -1,0 +1,6 @@
+# Thuê Xe Máy An Nga Đà Nẵng — robots.txt
+# Thay thế dòng Sitemap bên dưới sau khi cấu hình tên miền chính thức.
+User-agent: *
+Allow: /
+
+# Sitemap: https://YOUR-DOMAIN.com/sitemap.xml

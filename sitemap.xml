@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  MẪU SITEMAP: Chưa cấu hình tên miền chính thức vì thông tin đầu vào chưa cung cấp domain.
+  Hãy thay thế "https://YOUR-DOMAIN.com" bằng tên miền thật trước khi xuất bản và gửi Google Search Console.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://YOUR-DOMAIN.com/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>
